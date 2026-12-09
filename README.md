@@ -1,16 +1,77 @@
-## Hi there 👋
+# Hi, I'm Priyanshu 👋
 
-<!--
-**priyanshu98217/priyanshu98217** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Computer Science Student | Backend Developer | Open Source Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in building scalable software systems, backend engineering, and exploring open-source technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm strengthening my problem-solving skills, learning system design, and preparing to contribute to real-world open-source projects.
+
+---
+
+## 🛠️ Technical Skills
+
+**Languages**
+- C++
+- JavaScript
+- Python
+
+**Backend Development**
+- Node.js
+- Express.js
+- REST APIs
+
+**Databases**
+- PostgreSQL
+- MongoDB
+
+**Tools**
+- Git & GitHub
+- VS Code
+- Postman
+
+---
+
+## 🚀 Projects
+
+### 1. RailBook
+An IRCTC-inspired railway booking backend focused on database transactions, concurrency control, and reliable booking workflows.
+
+**Technologies:** Node.js, Express.js, PostgreSQL
+
+### 2. RateGate
+A multi-tenant API gateway with API key authentication and configurable rate-limiting strategies.
+
+**Technologies:** Node.js, Express.js, MongoDB, Redis
+
+### 3. VoxPilot
+An AI-powered desktop automation assistant designed to execute desktop tasks through an intelligent automation workflow.
+
+**Technologies:** Python
+
+---
+
+## 📚 Currently Learning
+
+- Data Structures and Algorithms
+- Backend Engineering
+- Operating Systems and Computer Networks
+- System Design
+- Open Source Development
+- AI/ML Fundamentals
+
+---
+
+## 🎯 Current Goals
+
+- Contribute to meaningful open-source projects.
+- Participate in Google Summer of Code 2027.
+- Improve my software engineering skills.
+- Build reliable and scalable applications.
+
+---
+
+## 🤝 Let's Connect
+
+- GitHub: https://github.com/priyanshu98217
+
+I'm always interested in learning, collaborating, and contributing to interesting software projects!
