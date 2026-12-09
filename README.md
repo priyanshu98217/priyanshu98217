@@ -1,10 +1,10 @@
 # Hi, I'm Priyanshu 👋
 
-### B.Tech Computer Science Student | Backend Developer | Open Source Enthusiast
+### B.Tech Computer Science Student | Aspiring Software Engineer | Open Source Enthusiast
 
-I'm a Computer Science student interested in building scalable software systems, backend engineering, and exploring open-source technologies.
+I'm a Computer Science student interested in backend engineering, software development, problem-solving, and open-source technologies.
 
-Currently, I'm strengthening my problem-solving skills, learning system design, and preparing to contribute to real-world open-source projects.
+I enjoy building practical software projects while strengthening my understanding of computer science fundamentals.
 
 ---
 
@@ -31,22 +31,27 @@ Currently, I'm strengthening my problem-solving skills, learning system design, 
 
 ---
 
-## 🚀 Projects
+## 🚀 Projects I'm Building
 
-### 1. RailBook
-An IRCTC-inspired railway booking backend focused on database transactions, concurrency control, and reliable booking workflows.
+### RailBook
+An IRCTC-inspired railway booking system focused on learning backend architecture, database transactions, concurrency control, and reliable booking workflows.
 
 **Technologies:** Node.js, Express.js, PostgreSQL
 
-### 2. RateGate
-A multi-tenant API gateway with API key authentication and configurable rate-limiting strategies.
+### RateGate
+A multi-tenant API gateway project exploring API key authentication and configurable rate-limiting strategies.
 
 **Technologies:** Node.js, Express.js, MongoDB, Redis
 
-### 3. VoxPilot
-An AI-powered desktop automation assistant designed to execute desktop tasks through an intelligent automation workflow.
+### VoxPilot
+An AI-powered desktop automation assistant exploring intelligent task execution and desktop automation.
 
 **Technologies:** Python
+
+### ClipForge
+A YouTube clip-generation platform exploring video processing and automated content creation.
+
+**Status:** In development
 
 ---
 
@@ -56,17 +61,17 @@ An AI-powered desktop automation assistant designed to execute desktop tasks thr
 - Backend Engineering
 - Operating Systems and Computer Networks
 - System Design
-- Open Source Development
 - AI/ML Fundamentals
+- Open Source Development
 
 ---
 
 ## 🎯 Current Goals
 
 - Contribute to meaningful open-source projects.
-- Participate in Google Summer of Code 2027.
-- Improve my software engineering skills.
-- Build reliable and scalable applications.
+- Prepare for Google Summer of Code 2027.
+- Improve software engineering and problem-solving skills.
+- Build practical and reliable software systems.
 
 ---
 
@@ -74,4 +79,4 @@ An AI-powered desktop automation assistant designed to execute desktop tasks thr
 
 - GitHub: https://github.com/priyanshu98217
 
-I'm always interested in learning, collaborating, and contributing to interesting software projects!
+Always interested in learning, collaborating, and contributing to interesting software projects!
